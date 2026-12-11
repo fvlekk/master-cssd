@@ -1,0 +1,16 @@
+,accidents,graves,part de graves,rappel,précision,part en alerte,graves ratés
+Occitanie,802,436,0.544,0.952,0.628,0.824,21
+Bourgogne-Franche-Comté,376,200,0.532,0.925,0.627,0.785,15
+Centre-Val de Loire,319,132,0.414,0.894,0.599,0.618,14
+Nouvelle-Aquitaine,835,382,0.457,0.887,0.653,0.622,43
+Corse,113,50,0.442,0.88,0.603,0.646,6
+Pays de la Loire,466,220,0.472,0.868,0.675,0.607,29
+Hauts-de-France,534,253,0.474,0.866,0.567,0.723,34
+Auvergne-Rhône-Alpes,1172,521,0.445,0.864,0.598,0.642,71
+Normandie,488,237,0.486,0.861,0.598,0.699,33
+Grand Est,604,232,0.384,0.849,0.553,0.589,35
+Bretagne,457,194,0.425,0.835,0.63,0.562,32
+Outre-mer,700,297,0.424,0.835,0.6,0.59,49
+Provence-Alpes-Côte d'Azur,969,402,0.415,0.833,0.556,0.622,67
+Île-de-France (hors Paris),2213,290,0.131,0.4,0.422,0.124,174
+Paris,833,86,0.103,0.023,1.0,0.002,84

@@ -1,0 +1,4 @@
+,average_precision,recall,f1,accuracy,precision,écart-type AP
+Baseline (classe majoritaire),0.361,0.0,0.0,0.639,0.0,0.0
+Régression logistique,0.692,0.738,0.671,0.738,0.615,0.01
+HistGradientBoosting,0.707,0.593,0.64,0.759,0.695,0.007

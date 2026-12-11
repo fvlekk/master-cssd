@@ -1,0 +1,5 @@
+,average precision,écart avec le modèle
+modèle retenu,0.707,0.0
+sans le département,0.681,-0.026
+sans les âges,0.698,-0.008
+avec les variables d'enquête,0.712,0.005
