@@ -1,0 +1,9 @@
+,,part de graves,rappel,précision,part en alerte
+Paris,avec dep,0.095,0.006,0.182,0.003
+Petite couronne,avec dep,0.098,0.034,0.358,0.009
+Grande couronne,avec dep,0.238,0.655,0.477,0.327
+Reste de la France,avec dep,0.451,0.856,0.601,0.642
+Paris,sans dep,0.095,0.151,0.189,0.076
+Petite couronne,sans dep,0.098,0.441,0.155,0.279
+Grande couronne,sans dep,0.238,0.753,0.394,0.455
+Reste de la France,sans dep,0.451,0.832,0.59,0.636

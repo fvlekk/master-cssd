@@ -1,0 +1,5 @@
+,average_precision,recall,f1,accuracy,precision,écart-type AP
+HistGradientBoosting (retenu),0.707,0.593,0.64,0.759,0.695,0.007
+"HGB, class_weight=balanced",0.707,0.745,0.681,0.747,0.626,0.006
+"HGB, sous-échantillonnage du train",0.703,0.753,0.68,0.743,0.619,0.008
+Forêt aléatoire (300 arbres),0.692,0.528,0.604,0.75,0.706,0.006
