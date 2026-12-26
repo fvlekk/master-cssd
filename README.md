@@ -1,6 +1,21 @@
 # Master CSSD (Université Paris 8)
 
-Labs and projects of my Master in Cybersecurity and Data Science, grouped by subject.
+Labs and projects of my Master in Cybersecurity and Data Science, grouped by subject. Each lab keeps the output of its real run.
+
+## Start here: how severe will this road accident be?
+
+[`data-science/tp-accidents`](data-science/tp-accidents) predicts, from what is known when the emergency call comes in, whether an accident will cause a death or a hospitalisation. Open data, 54,402 French accidents in 2024.
+
+![Precision-recall curve, cross-validation and test set](data-science/tp-accidents/resultats/03_precision_rappel.png)
+
+| Test set, used once | Average precision | Recall | Precision |
+|---|---|---|---|
+| Baseline | 0.361 | 0% | 0% |
+| HistGradientBoosting | **0.723** | **82.0%** | **59.6%** |
+
+The error analysis matters more than the score: recall falls to 2% in Paris, so the model must not be used as is to allocate rescue teams. The [notebook](data-science/tp-accidents/TP_Data_Scientist_SEHILI_Falek.ipynb) explains why and ends with a model card.
+
+## All labs
 
 | Folder | Content |
 |---|---|
