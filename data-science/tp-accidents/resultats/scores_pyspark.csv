@@ -1,0 +1,3 @@
+modele,average_precision,recall,f1,écart-type AP,durée (s)
+"Régression logistique (MLlib, équilibrée)",0.6922,0.7386,0.6715,0.0099,27
+"Gradient boosting (MLlib, 60 arbres)",0.689,0.5567,0.6142,0.007,72

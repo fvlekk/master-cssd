@@ -1,0 +1,19 @@
+[project]
+name = "tp-accidents"
+version = "0.1.0"
+description = "Severity of French road accidents 2024 (BAAC): machine learning lab"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "nbconvert>=7.18.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
+
+[dependency-groups]
+spark = [
+    "pyspark==3.5.*",
+    "setuptools>=84.2.1",
+]

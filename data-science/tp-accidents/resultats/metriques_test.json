@@ -1,0 +1,12 @@
+{
+  "average_precision_cv": 0.7067170701303626,
+  "average_precision_test": 0.7230908813645093,
+  "seuil": 0.31150888586263037,
+  "rappel_test": 0.8201932858596134,
+  "precision_test": 0.5956778721832287,
+  "detectes": 3225,
+  "rates": 707,
+  "fausses_alertes": 2189,
+  "vrais_negatifs": 4760,
+  "part_en_alerte": 0.4975645620806911
+}
